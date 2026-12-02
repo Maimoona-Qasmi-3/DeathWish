@@ -1,0 +1,14 @@
+package deathwish;
+
+public enum GameState {
+    MAIN_MENU,
+    CONTROLS,
+    PLAYING_CHECKPOINT,
+    PLAYING_GAME_ROOM,
+    PLAYING_SETPIECE,
+    BOSS_FIGHT,
+    PAUSED,
+    PLAYER_FAILED,
+    LEVEL_TRANSITION,
+    ENDING
+}

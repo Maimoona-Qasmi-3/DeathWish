@@ -1,0 +1,6 @@
+out/
+.3A-extract/
+*.class
+.vscode/
+*.zip
+!DeathWish-Complete.zip
